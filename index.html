@@ -1287,6 +1287,7 @@ function buildProjectCard(p,idx){
   card.querySelector('[data-details]').addEventListener('click',e=>{ e.stopPropagation(); openProject(idx,'dash'); });
   const cb=card.querySelector('[data-case]'); if(cb) cb.addEventListener('click',e=>{ e.stopPropagation(); openProject(idx,'case'); });
   const gb=card.querySelector('[data-gallery]'); if(gb) gb.addEventListener('click',e=>{ e.stopPropagation(); openGallery(p.media); });
+  const th=card.querySelector('.proj-thumb'); if(th&&(p.deck||p.caseFile)){ th.style.cursor='pointer'; th.addEventListener('click',e=>{ if(hubKind==='cases'){ e.stopPropagation(); openProject(idx,'case'); } }); }
   card.addEventListener('click',()=>{ if(p.media&&p.media.length) openGallery(p.media); else openProject(idx,'dash'); });
   return card;
 }
