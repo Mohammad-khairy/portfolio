@@ -51,8 +51,8 @@
     {
       "id": "cert-bwai",
       "title": {
-        "en": "Build with AI — Google & ITI",
-        "ar": "Build with AI — Google & ITI"
+        "en": "Build with AI: MASR Edition",
+        "ar": "Build with AI: MASR Edition"
       },
       "issuer": {
         "en": "Google & ITI",
@@ -63,7 +63,7 @@
         "en": "Recognized among the Top 5,000 Developers in the program.",
         "ar": "ضمن أفضل 5,000 مطوّر في البرنامج."
       },
-      "img": "",
+      "img": "https://mohammad-khairy.github.io/portfolio/media/Build-with-AI-MASR-Edition-certificate.svg",
       "link": ""
     },
     {
@@ -198,8 +198,8 @@
     "ar": "أنا محمد خيري، محلل بيانات وطالب في علوم الحاسب. ببني لوحات معلومات تفاعلية ونماذج بيانات وخطوط ETL باستخدام Power BI وSQL وإكسل وبايثون."
   },
   "about": {
-    "en": "Motivated Data Analyst certified with the Google Data Analytics Professional Certificate and recognized among the Top 5,000 Developers in the Build with AI program by Google & ITI. Hands-on experience in SQL, Power BI and Excel, with a proven ability to write efficient queries, clean and transform data, and perform complex data modeling. Skilled in extracting actionable insights from large datasets and building interactive dashboards that uncover business trends. Computer Science student at Pharos University in Alexandria, seeking an online data analysis internship.",
-    "ar": "محلل بيانات حاصل على شهادة Google الاحترافية في تحليل البيانات، ومصنَّف ضمن أفضل 5,000 مطوّر في برنامج Build with AI من Google وITI. خبرة عملية في SQL وPower BI وإكسل، وقدرة مثبتة على كتابة استعلامات فعالة وتنظيف البيانات وتحويلها وبناء نماذج بيانات معقدة. ماهر في استخراج رؤى قابلة للتنفيذ من مجموعات بيانات كبيرة وبناء لوحات معلومات تفاعلية تكشف اتجاهات الأعمال. طالب علوم حاسب بجامعة فاروس بالإسكندرية، وببحث عن تدريب تحليل بيانات عن بُعد."
+    "en": "Motivated Data Analyst certified with the Google Data Analytics Professional Certificate and recognized among the Top 5,000 Developers in the Build with AI: MASR Edition program by Google & ITI. Hands-on experience in SQL, Power BI and Excel, with a proven ability to write efficient queries, clean and transform data, and perform complex data modeling. Skilled in extracting actionable insights from large datasets and building interactive dashboards that uncover business trends. Computer Science student at Pharos University in Alexandria, seeking an online data analysis internship.",
+    "ar": "محلل بيانات حاصل على شهادة Google الاحترافية في تحليل البيانات، ومصنَّف ضمن أفضل 5,000 مطوّر في برنامج Build with AI: MASR Edition من Google وITI. خبرة عملية في SQL وPower BI وإكسل، وقدرة مثبتة على كتابة استعلامات فعالة وتنظيف البيانات وتحويلها وبناء نماذج بيانات معقدة. ماهر في استخراج رؤى قابلة للتنفيذ من مجموعات بيانات كبيرة وبناء لوحات معلومات تفاعلية تكشف اتجاهات الأعمال. طالب علوم حاسب بجامعة فاروس بالإسكندرية، وببحث عن تدريب تحليل بيانات عن بُعد."
   },
   "projects": [
     {
