@@ -211,7 +211,9 @@
       "tools": [
         "Python",
         "SQL (PostgreSQL)",
-        "Power BI"
+        "Power BI",
+        "DAX",
+        "Power Query"
       ],
       "featured": true,
       "desc": {
@@ -251,8 +253,8 @@
       },
       "tools": [
         "Power BI",
-        "Power Query",
-        "DAX"
+        "DAX",
+        "Power Query"
       ],
       "featured": true,
       "desc": {
@@ -293,8 +295,8 @@
       },
       "tools": [
         "Power BI",
-        "Power Query",
-        "DAX"
+        "DAX",
+        "Power Query"
       ],
       "featured": false,
       "desc": {
@@ -383,7 +385,9 @@
       },
       "tools": [
         "Microsoft Excel",
-        "Pivot Tables"
+        "Power Query",
+        "Pivot Table",
+        "DAX"
       ],
       "featured": false,
       "desc": {
@@ -423,8 +427,9 @@
       },
       "tools": [
         "Microsoft Excel",
-        "Pivot Tables",
-        "Charts"
+        "Power Query",
+        "Pivot Table",
+        "DAX"
       ],
       "featured": false,
       "desc": {
@@ -464,7 +469,9 @@
       },
       "tools": [
         "Microsoft Excel",
-        "Advanced Formulas"
+        "Power Query",
+        "Pivot Table",
+        "DAX"
       ],
       "featured": false,
       "desc": {
